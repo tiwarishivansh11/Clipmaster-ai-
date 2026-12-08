@@ -1,0 +1,6 @@
+{
+  "name": "ClipMaster",
+  "description": "Native Android AI-powered video editor with auto-clipping, timeline editing, AI Studio, AI assistant, captions, thumbnail maker, and 1080p export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
